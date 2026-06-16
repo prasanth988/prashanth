@@ -1,3 +1,5 @@
+
+
 frappe.query_reports["Advance GL Report"] = {
     filters: [
         {

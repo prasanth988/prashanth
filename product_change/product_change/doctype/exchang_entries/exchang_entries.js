@@ -44,6 +44,8 @@
 
 //  child table lo new_item field name
 
+
+
 frappe.ui.form.on("Exchang Entries", {
 
     sales_invoice: function(frm) {
@@ -75,5 +77,5 @@ frappe.ui.form.on("Exchang Entries", {
             }
         });
     }
-    
+
 });
