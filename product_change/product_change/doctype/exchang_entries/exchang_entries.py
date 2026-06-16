@@ -275,5 +275,5 @@ def get_invoice_items(sales_invoice):
                 "rate": row.rate
             }
         )
-
-    return data
+        
+        return data

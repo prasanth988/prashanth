@@ -75,4 +75,5 @@ frappe.ui.form.on("Exchang Entries", {
             }
         });
     }
+    
 });
